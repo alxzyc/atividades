@@ -1,0 +1,8 @@
+Entrega das atividades de Programação WEB Responsiva.
+Aluno: João Pedro Alves Lacerda De Jesus
+Idade: 18 anos
+Curso: Ciência da Computação - 1º período - UNIP
+Profissão: Dev Fullstack pela Pacto Soluções
+Matrícula: não informada
+
+Observação: quando a atividade pedia dados da carteira de identidade, foram usados apenas os dados informados pelo aluno, sem RG/CPF.
